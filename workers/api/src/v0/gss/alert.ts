@@ -123,7 +123,7 @@ function isWellFormedApiKey(token: string): boolean {
 	if (ak_id_buffer.byteLength !== 16 || !zm.validate(zm.uuidv7(), hexToUuid(ak_id_buffer.toString('hex')))) return false;
 
 	const ak_secret_buffer = Buffer.from(ak_secret_base64url, 'base64url');
-	// eslint-disable-next-line @typescript-eslint/no-unnecessary-type-assertion
+	 
 	return ak_secret_buffer.byteLength === expectedSecretBytesByVersion[parseInt(version) as ApiKeyVersions];
 }
 
@@ -155,7 +155,7 @@ function parseToken(item: ParsedTokenBase): ParsedToken {
 	return {
 		...item,
 		wellFormed: true,
-		// eslint-disable-next-line @typescript-eslint/no-unnecessary-type-assertion
+		 
 		version: parseInt(versionPart.slice('ase_'.length)) as ApiKeyVersions,
 		ak_id_hex: Buffer.from(ak_id_base64url, 'base64url').toString('hex'),
 		ak_secret_buffer: Buffer.from(ak_secret_base64url, 'base64url'),
