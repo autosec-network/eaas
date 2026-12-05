@@ -27,7 +27,7 @@
 	},
 	"homepage": "https://github.com/autosec-network/eaas/blob/production/workers/api/README.md",
 	"dependencies": {
-		"@hono/zod-openapi": "1.6.3",
+		"@hono/zod-openapi": "1.6.4",
 		"@hono/zod-validator": "0.9.1",
 		"@noble/post-quantum": "0.7.1",
 		"cron-schedule": "6.0.0",
@@ -35,7 +35,7 @@
 		"db": "*",
 		"drizzle-orm": "1.0.0-rc.4",
 		"helpers": "*",
-		"hono": "4.13.7",
+		"hono": "4.13.23",
 		"iata-location": "1.0.1",
 		"jose": "6.2.12",
 		"types": "*",
